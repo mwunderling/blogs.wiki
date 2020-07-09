@@ -1,3 +1,5 @@
+[Source](https://mwunderling.com/blog/traefik2.html)
+
 
 Getting started with Traefik 2 can be a handful (...even if you are migrating from v1). It's high configurability, an element that makes Traefik a truly powerful reverse proxy, also makes comparability across setup guides difficult. And since no two systems are seldom alike, multiple guides often need referencing to complete a setup. The process is supposed to be easy, it's certainly billed as such....  
 > ["Traefik is an open-source Edge Router that makes publishing your services a fun and easy experience"](https://docs.traefik.io/)
